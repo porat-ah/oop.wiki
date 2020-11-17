@@ -1,6 +1,6 @@
 # Test results :
 # The Graph : 
-  
+  ![](https://github.com/porat-ah/oop/blob/task1/images/test_graph.png)
 ## WGraph_AlgoTest : 
 * test 1 : 9 s 475 ms
 * test 2 : 7 s 772 ms
